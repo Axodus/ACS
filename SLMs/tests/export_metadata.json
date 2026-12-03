@@ -1,0 +1,4 @@
+{
+  "base_model": "unsloth/Qwen3-0.6B-bnb-4bit",
+  "source_checkpoint": "/home/axodus/.unsloth/studio/outputs/unsloth_Qwen3-0.6B-bnb-4bit__project-axodus-beta-test-v2_1796228251"
+}
